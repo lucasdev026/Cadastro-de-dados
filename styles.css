@@ -1,0 +1,29 @@
+header { 
+    padding: 10px;
+    border-radius: 13px;
+    align-self: center;
+    text-align: center;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    width: 180px;
+    padding: 20px;
+    padding-bottom: 10px;
+    margin: 20px;
+    background: rgb(82, 235, 255);
+    flex-grow: 1px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+input{
+   border-radius: 10px;
+   border-color: rgb(4, 152, 137);
+   
+}
+button{
+    border-radius: 9px;
+}
+h2{
+    text-align: center;
+}

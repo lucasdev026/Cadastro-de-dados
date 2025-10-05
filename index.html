@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro do instituto (EBAC)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h2>Cadastro dos dados</h2>
+    <header>
+        <forms>
+            
+            <form action="/registro" method="POST">
+            <label for="CEP" placeholder="CEP">CEP:</label>
+            <input type="number" id="CEP" name="CEP" required>
+
+            <label for="Logradouro" placeholder="Logradouro">Logradouro:</label>
+            <input type="text" id="Logradouro" name="Logradouro" required>
+
+            <label for="Número" placeholder="Número">Número:</label>
+            <input type="number" id="Número" name="Número" required>
+
+            <label for="Cidade" placeholder="Cidade">Cidade:</label>
+            <input type="text" id="Cidade" name="localidade" required>
+
+            <label for="Estado" placeholder="Estado">Estado:</label>
+            <input type="text" id="Estado" name="Estado" required>
+
+            <label for="Bairro" placeholder="Bairro">Bairro:</label>
+            <input type="text" id="Bairro" name="Bairro" required>
+
+            <button type="button" id="button">Cadastrar</button>
+
+
+        </forms>
+    </header>
+    
+
+    <script src="scripts.js"></script>
+
+
+</body>
+</html>
